@@ -1,0 +1,9 @@
+# environment files
+.env
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# cache directories
+.cache
+.cache/
